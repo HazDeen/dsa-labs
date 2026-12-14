@@ -1,0 +1,121 @@
+variant,seed,text_type,text_size,pattern_length,pattern,algorithm,occurrences,comparisons,median_ms
+12,42,small_alphabet,1000,4,fcae,naive,1,1163,0.129833
+12,42,small_alphabet,1000,4,fcae,kmp,1,1145,0.062625
+12,42,small_alphabet,1000,4,fcae,rabin_karp,1,4,0.17725
+12,42,small_alphabet,1000,4,fcae,boyer_moore,1,365,0.062666
+12,42,small_alphabet,3000,4,fcae,naive,3,3510,0.401667
+12,42,small_alphabet,3000,4,fcae,kmp,3,3440,0.197417
+12,42,small_alphabet,3000,4,fcae,rabin_karp,3,12,0.540791
+12,42,small_alphabet,3000,4,fcae,boyer_moore,3,1111,0.195834
+12,42,small_alphabet,10000,4,fcae,naive,8,11673,1.350833
+12,42,small_alphabet,10000,4,fcae,kmp,8,11431,0.658625
+12,42,small_alphabet,10000,4,fcae,rabin_karp,8,32,1.872625
+12,42,small_alphabet,10000,4,fcae,boyer_moore,8,3810,0.673166
+12,42,small_alphabet,30000,4,fcae,naive,14,35051,4.066291
+12,42,small_alphabet,30000,4,fcae,kmp,14,34359,1.983042
+12,42,small_alphabet,30000,4,fcae,rabin_karp,14,56,5.630459
+12,42,small_alphabet,30000,4,fcae,boyer_moore,14,11412,2.155958
+12,42,small_alphabet,100000,4,fcae,naive,46,116671,13.536125
+12,42,small_alphabet,100000,4,fcae,kmp,46,114320,6.618458
+12,42,small_alphabet,100000,4,fcae,rabin_karp,46,184,18.758334
+12,42,small_alphabet,100000,4,fcae,boyer_moore,46,37960,6.720333
+12,42,small_alphabet,1000,16,ggceebfdfdacaggf,naive,1,1182,0.129625
+12,42,small_alphabet,1000,16,ggceebfdfdacaggf,kmp,1,1165,0.064042
+12,42,small_alphabet,1000,16,ggceebfdfdacaggf,rabin_karp,1,16,0.165875
+12,42,small_alphabet,1000,16,ggceebfdfdacaggf,boyer_moore,1,211,0.031875
+12,42,small_alphabet,3000,16,ggceebfdfdacaggf,naive,1,3506,0.400125
+12,42,small_alphabet,3000,16,ggceebfdfdacaggf,kmp,1,3431,0.195334
+12,42,small_alphabet,3000,16,ggceebfdfdacaggf,rabin_karp,1,16,0.504166
+12,42,small_alphabet,3000,16,ggceebfdfdacaggf,boyer_moore,1,588,0.096042
+12,42,small_alphabet,10000,16,ggceebfdfdacaggf,naive,1,11605,1.347417
+12,42,small_alphabet,10000,16,ggceebfdfdacaggf,kmp,1,11371,0.654667
+12,42,small_alphabet,10000,16,ggceebfdfdacaggf,rabin_karp,1,16,1.695875
+12,42,small_alphabet,10000,16,ggceebfdfdacaggf,boyer_moore,1,1860,0.311084
+12,42,small_alphabet,30000,16,ggceebfdfdacaggf,naive,1,34879,4.056542
+12,42,small_alphabet,30000,16,ggceebfdfdacaggf,kmp,1,34142,1.974875
+12,42,small_alphabet,30000,16,ggceebfdfdacaggf,rabin_karp,1,16,5.0725
+12,42,small_alphabet,30000,16,ggceebfdfdacaggf,boyer_moore,1,5538,0.933083
+12,42,small_alphabet,100000,16,ggceebfdfdacaggf,naive,1,116562,13.525583
+12,42,small_alphabet,100000,16,ggceebfdfdacaggf,kmp,1,114019,6.604875
+12,42,small_alphabet,100000,16,ggceebfdfdacaggf,rabin_karp,1,16,16.909459
+12,42,small_alphabet,100000,16,ggceebfdfdacaggf,boyer_moore,1,18518,3.249375
+12,42,small_alphabet,1000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,naive,1,1134,0.127167
+12,42,small_alphabet,1000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,kmp,1,1192,0.067917
+12,42,small_alphabet,1000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,rabin_karp,1,64,0.172
+12,42,small_alphabet,1000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,boyer_moore,1,248,0.033459
+12,42,small_alphabet,3000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,naive,1,3474,0.417167
+12,42,small_alphabet,3000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,kmp,1,3479,0.205291
+12,42,small_alphabet,3000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,rabin_karp,1,64,0.521833
+12,42,small_alphabet,3000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,boyer_moore,1,521,0.082208
+12,42,small_alphabet,10000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,naive,1,11699,1.393042
+12,42,small_alphabet,10000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,kmp,1,11522,0.688
+12,42,small_alphabet,10000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,rabin_karp,1,64,1.773083
+12,42,small_alphabet,10000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,boyer_moore,1,1329,0.224666
+12,42,small_alphabet,30000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,naive,1,35050,4.34975
+12,42,small_alphabet,30000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,kmp,1,34402,2.076833
+12,42,small_alphabet,30000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,rabin_karp,1,64,5.447333
+12,42,small_alphabet,30000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,boyer_moore,1,3619,0.634083
+12,42,small_alphabet,100000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,naive,1,116612,14.426583
+12,42,small_alphabet,100000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,kmp,1,114311,7.178625
+12,42,small_alphabet,100000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,rabin_karp,1,64,18.050541
+12,42,small_alphabet,100000,64,caafeffdgcdfegeeabcababeccbbgeebfbcgedeffbacbbggcecgdbbdbegcbgda,boyer_moore,1,11562,2.024209
+12,42,natural,1000,4,i ku,naive,1,1120,0.131667
+12,42,natural,1000,4,i ku,kmp,1,1096,0.06275
+12,42,natural,1000,4,i ku,rabin_karp,1,4,0.184875
+12,42,natural,1000,4,i ku,boyer_moore,1,336,0.058792
+12,42,natural,3000,4,i ku,naive,3,3318,0.40875
+12,42,natural,3000,4,i ku,kmp,3,3244,0.190583
+12,42,natural,3000,4,i ku,rabin_karp,3,12,0.562375
+12,42,natural,3000,4,i ku,boyer_moore,3,964,0.176667
+12,42,natural,10000,4,i ku,naive,6,11119,1.364542
+12,42,natural,10000,4,i ku,kmp,6,10852,0.648708
+12,42,natural,10000,4,i ku,rabin_karp,6,24,1.8915
+12,42,natural,10000,4,i ku,boyer_moore,6,3150,0.592167
+12,42,natural,30000,4,i ku,naive,17,33344,4.103
+12,42,natural,30000,4,i ku,kmp,17,32530,1.946041
+12,42,natural,30000,4,i ku,rabin_karp,17,68,5.683833
+12,42,natural,30000,4,i ku,boyer_moore,17,9499,1.735541
+12,42,natural,100000,4,i ku,naive,47,111319,13.265667
+12,42,natural,100000,4,i ku,kmp,47,108572,6.296125
+12,42,natural,100000,4,i ku,rabin_karp,47,188,18.320334
+12,42,natural,100000,4,i ku,boyer_moore,47,31595,5.833542
+12,42,natural,1000,16,e bukadunu ludel,naive,1,1117,0.1305
+12,42,natural,1000,16,e bukadunu ludel,kmp,1,1108,0.062833
+12,42,natural,1000,16,e bukadunu ludel,rabin_karp,1,16,0.171542
+12,42,natural,1000,16,e bukadunu ludel,boyer_moore,1,138,0.023458
+12,42,natural,3000,16,e bukadunu ludel,naive,1,3353,0.422083
+12,42,natural,3000,16,e bukadunu ludel,kmp,1,3292,0.196709
+12,42,natural,3000,16,e bukadunu ludel,rabin_karp,1,16,0.543042
+12,42,natural,3000,16,e bukadunu ludel,boyer_moore,1,334,0.058375
+12,42,natural,10000,16,e bukadunu ludel,naive,1,11153,1.321292
+12,42,natural,10000,16,e bukadunu ludel,kmp,1,10912,0.628458
+12,42,natural,10000,16,e bukadunu ludel,rabin_karp,1,16,1.690334
+12,42,natural,10000,16,e bukadunu ludel,boyer_moore,1,1018,0.18575
+12,42,natural,30000,16,e bukadunu ludel,naive,1,33497,3.99025
+12,42,natural,30000,16,e bukadunu ludel,kmp,1,32710,1.893041
+12,42,natural,30000,16,e bukadunu ludel,rabin_karp,1,16,5.083
+12,42,natural,30000,16,e bukadunu ludel,boyer_moore,1,3088,0.568833
+12,42,natural,100000,16,e bukadunu ludel,naive,1,111527,13.523125
+12,42,natural,100000,16,e bukadunu ludel,kmp,1,108781,6.596791
+12,42,natural,100000,16,e bukadunu ludel,rabin_karp,1,16,16.94725
+12,42,natural,100000,16,e bukadunu ludel,boyer_moore,1,10089,1.870542
+12,42,natural,1000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,naive,1,1059,0.119166
+12,42,natural,1000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,kmp,1,1113,0.061
+12,42,natural,1000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,rabin_karp,1,64,0.165583
+12,42,natural,1000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,boyer_moore,1,185,0.024708
+12,42,natural,3000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,naive,1,3163,0.390458
+12,42,natural,3000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,kmp,1,3197,0.187875
+12,42,natural,3000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,rabin_karp,1,64,0.5215
+12,42,natural,3000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,boyer_moore,1,297,0.0435
+12,42,natural,10000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,naive,1,10542,1.284708
+12,42,natural,10000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,kmp,1,10502,0.6075
+12,42,natural,10000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,rabin_karp,1,64,1.695
+12,42,natural,10000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,boyer_moore,1,711,0.115083
+12,42,natural,30000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,naive,1,31532,3.8675
+12,42,natural,30000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,kmp,1,31302,1.806958
+12,42,natural,30000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,rabin_karp,1,64,5.086709
+12,42,natural,30000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,boyer_moore,1,1957,0.334833
+12,42,natural,100000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,naive,1,104841,12.878666
+12,42,natural,100000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,kmp,1,104038,6.024792
+12,42,natural,100000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,rabin_karp,1,64,16.916791
+12,42,natural,100000,64,delutu rani mesaseso sina mobube bukadunu ludeluvolo voka divude,boyer_moore,1,6260,1.09875
