@@ -16,6 +16,7 @@
 | 4 | [MergeSort, CountingSort, RadixSort LSD и HeapSort](lab04/README.md) | [ЛР 4](reports/lab04_report.md) |
 | 5 | [Бинарное дерево поиска](lab05/README.md) | [ЛР 5](reports/lab05_report.md) |
 | 6 | [Линейный, бинарный и интерполяционный поиск](lab06/README.md) | [ЛР 6](reports/lab06_report.md) |
+| 8 | [Хеш-таблица с отдельными цепочками](lab08/README.md) | [ЛР 8](reports/lab08_report.md) |
 
 ## Домашние задания
 
